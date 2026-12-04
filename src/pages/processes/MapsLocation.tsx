@@ -1,69 +1,236 @@
+import { useState } from 'react';
 import styles from '../../styles/Layout.module.css';
 
+interface ActiveMap {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
 export default function MapsLocation() {
+  const [expandedMap, setExpandedMap] = useState<ActiveMap | null>(null);
+
   return (
     <div>
       <header className={styles.pageHeader}>
         <span className={styles.badge}>Earth Processes • Topic 1</span>
         <h1 className={styles.title}>Maps, Location, and Cartographers</h1>
         <p className={styles.subtitle}>
-          Geographic coordinates, projections, topographic mapping, and cartographic history of [Country Name].
+          Geographic position, latitudinal span, territorial evolution, and the cartographers who mapped Colombia.
         </p>
       </header>
 
       <section className={styles.section}>
+        <h2 className={styles.sectionTitle}>Global Position & Latitudinal Range</h2>
+        <div className={styles.grid2}>
+          <article className={`${styles.card} ${styles.cardAccentTop}`}>
+            <div>
+              <h3>Continental Location</h3>
+              <p>
+                Colombia is located in the <strong>northwestern corner of South America</strong>, serving as the geographic bridge connecting South America to Central America via the Isthmus of Panama.
+              </p>
+              <p>
+                It is the only South American nation with coastlines along both the <strong>Pacific Ocean</strong> to the west and the <strong>Caribbean Sea</strong> (an arm of the Atlantic Ocean) to the north. Colombia shares land borders with Panama, Venezuela, Brazil, Peru, and Ecuador.
+              </p>
+            </div>
+          </article>
+
+          <article className={`${styles.card} ${styles.cardAccentTop}`}>
+            <div>
+              <h3>Latitudinal Range</h3>
+              <p>
+                Colombia straddles the <strong>Equator (0°)</strong>, placing the entire country within the tropical zone. Because of this low-latitude position, Colombia experiences minimal seasonal variation in day length and temperature, with climate governed primarily by elevation rather than seasons.
+              </p>
+              <p>
+                On the mainland, Colombia spans roughly <strong>16.7° of latitude</strong>—from <strong>12°27′ N</strong> at Punta Gallinas on the Guajira Peninsula (the northernmost point of mainland South America) down to <strong>4°13′ S</strong> along the Amazon River near Leticia (extending beyond 13°N when including the San Andrés y Providencia archipelago).
+              </p>
+            </div>
+
+            <div className={styles.metaPillRow}>
+              <span className={styles.metaPill}>🧭 North: 12°27′ N (Punta Gallinas)</span>
+              <span className={styles.metaPill}>🧭 South: 4°13′ S (Leticia)</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <h2 className={styles.sectionTitle}>Physiographic & Historical Maps</h2>
+        <div className={styles.grid2}>
+          <figure className={styles.mediaFigure}>
+            <button
+              type="button"
+              className={styles.clickableMapBtn}
+              onClick={() =>
+                setExpandedMap({
+                  src: 'colombia_physio-2008.jpg',
+                  alt: 'Physiographic and political map of Colombia (2008)',
+                  caption:
+                    'Physiographic Map of Colombia (CIA, 2008): Drawn on a Transverse Mercator projection (central meridian 71°W), highlighting the three Andean cordilleras, major river systems, latitudinal gridlines (12°N to 4°S), and Caribbean/Pacific island territories.',
+                })
+              }
+            >
+              <img
+                src="colombia_physio-2008.jpg"
+                alt="Physiographic and political map of Colombia"
+                className={styles.mediaImage}
+              />
+              <span className={styles.mapExpandBadge}>Click to Expand</span>
+            </button>
+            <figcaption className={styles.figcaption}>
+              <strong>Figure 1 — Modern Physiographic Map (2008):</strong> Uses a <em>Transverse Mercator projection (CM 71°W)</em> to show Colombia’s Andean topography, river networks, and latitudinal span from 12°N to 4°S.
+            </figcaption>
+          </figure>
+
+          <figure className={styles.mediaFigure}>
+            <button
+              type="button"
+              className={styles.clickableMapBtn}
+              onClick={() =>
+                setExpandedMap({
+                  src: 'lagrancolombia_map.jpg',
+                  alt: '19th-century historical map of Gran Colombia (1821–1823)',
+                  caption:
+                    'Historical Map of the Republic of Colombia / Gran Colombia (1821–1823): Depicts the three founding departments—Cundinamarca (modern Colombia and Panama), Venezuela, and Ecuador—following the Wars of Independence.',
+                })
+              }
+            >
+              <img
+                src="lagrancolombia_map.jpg"
+                alt="Historical map of Gran Colombia showing Venezuela, Cundinamarca, and Ecuador"
+                className={styles.mediaImage}
+              />
+              <span className={styles.mapExpandBadge}>Click to Expand</span>
+            </button>
+            <figcaption className={styles.figcaption}>
+              <strong>Figure 2 — Historical Map of Gran Colombia (1821–1823):</strong> Illustrates the early post-independence union composed of the departments of Cundinamarca, Venezuela, and Ecuador.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <h2 className={styles.sectionTitle}>Historical Existence & Territorial Evolution</h2>
         <article className={styles.card}>
-          <h3>Weekly Research Overview</h3>
-          <p>
-            [TODO: Add your weekly research on Maps, Location, and Cartographers here.]
-          </p>
+          <div>
+            <h3>When Has Colombia Existed?</h3>
+            <p>
+              Following nearly three centuries of Spanish colonial rule as part of the Viceroyalty of New Granada, Colombia declared independence on <strong>July 20, 1810</strong> and secured definitive independence in <strong>1819</strong>. Since independence, the nation has existed under five successive constitutional eras:
+            </p>
+
+            <ul className={styles.timelineList}>
+              <li className={styles.timelineItem}>
+                <div className={styles.timelineEra}>
+                  <span className={styles.timelineTitle}>Gran Colombia (First Republic of Colombia)</span>
+                  <span className={styles.timelineYears}>1819 – 1831</span>
+                </div>
+                <p className={styles.timelineDesc}>
+                  A large federal republic envisioned by Simón Bolívar that united present-day Colombia, Venezuela, Ecuador, and Panama before dissolving into separate nations.
+                </p>
+              </li>
+
+              <li className={styles.timelineItem}>
+                <div className={styles.timelineEra}>
+                  <span className={styles.timelineTitle}>Republic of New Granada</span>
+                  <span className={styles.timelineYears}>1831 – 1858</span>
+                </div>
+                <p className={styles.timelineDesc}>
+                  Established after the secession of Venezuela and Ecuador, covering modern Colombia and Panama.
+                </p>
+              </li>
+
+              <li className={styles.timelineItem}>
+                <div className={styles.timelineEra}>
+                  <span className={styles.timelineTitle}>Granadine Confederation & United States of Colombia</span>
+                  <span className={styles.timelineYears}>1858 – 1886</span>
+                </div>
+                <p className={styles.timelineDesc}>
+                  Two federalist periods granting broad autonomy to sovereign regional states across the Andes and coasts.
+                </p>
+              </li>
+
+              <li className={styles.timelineItem}>
+                <div className={styles.timelineEra}>
+                  <span className={styles.timelineTitle}>Republic of Colombia (Modern Era)</span>
+                  <span className={styles.timelineYears}>1886 – Present</span>
+                </div>
+                <p className={styles.timelineDesc}>
+                  Created as a centralized unitary republic under the Constitution of 1886 (with Panama separating in 1903, and modern constitutional reforms adopted in 1991).
+                </p>
+              </li>
+            </ul>
+          </div>
         </article>
       </section>
 
       <section className={styles.section}>
-        <div className={styles.grid2}>
-          <figure className={styles.mediaFigure}>
-            <img
-              src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80"
-              alt="Map or satellite view placeholder"
-              className={styles.mediaImage}
-            />
-            <figcaption className={styles.figcaption}>
-              <strong>Map / Satellite Imagery:</strong> [TODO: Replace with a map, chart, or satellite image of your country.]
-            </figcaption>
-          </figure>
-
-          <div className={styles.videoCard}>
-            <div className={styles.videoWrapper}>
-              <iframe
-                src="https://www.youtube.com/embed/CMOoy776Pm4"
-                title="Geographic Video Presentation"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
+        <h2 className={styles.sectionTitle}>Pioneers of Colombian Cartography</h2>
+        <article className={`${styles.card} ${styles.cardAccentTop}`}>
+          <div className={styles.cartographerGrid}>
+            <figure className={styles.portraitFigure}>
+              <img
+                src="Retrato_Agustin_Codazzi.jpg"
+                alt="Portrait of cartographer Agustín Codazzi"
+                className={styles.portraitImage}
               />
-            </div>
-            <div className={styles.figcaption}>
-              <strong>Featured Video:</strong> [TODO: Replace embed URL with your presentation or geographic video.]
+              <figcaption className={styles.portraitCaption}>
+                <strong>Agustín Codazzi</strong>
+                <br />
+                (1793 – 1859)
+              </figcaption>
+            </figure>
+
+            <div>
+              <h3>Agustín Codazzi & The Chorographic Commission</h3>
+              <p>
+                <strong>Brief History:</strong> Born Giovanni Battista Agostino Codazzi in Lugo, Italy (1793), Codazzi served as an artillery engineer in Napoleon’s army before traveling to South America in 1817 to join Simón Bolívar’s independence campaign. After mapping Venezuela in the 1830s, he was commissioned by the government of New Granada (modern Colombia) in <strong>1850</strong> to lead the <strong>Chorographic Commission (<em>Comisión Corográfica</em>)</strong>—an ambitious nine-year expedition across rugged Andean peaks, dense tropical rainforests, and river basins until his death from malaria in 1859.
+              </p>
+
+              <p>
+                <strong>Biggest Cartographic Accomplishments:</strong>
+              </p>
+              <ul className={styles.accomplishmentList}>
+                <li>
+                  <strong>First Systematic National Survey (1850–1859):</strong> Produced the first instrument-measured topographic, hydrographic, and provincial maps of Colombia’s interior regions, replacing centuries-old colonial approximations.
+                </li>
+                <li>
+                  <strong>Foundational National Atlases:</strong> His field surveys formed the basis for the <em>Carta Geográfica de los Estados Unidos de Colombia</em> (1864) and the landmark <em>Atlas Geográfico e Histórico de la República de Colombia</em> (1889).
+                </li>
+                <li>
+                  <strong>Lasting National Legacy:</strong> Colombia’s official national mapping and geospatial agency—the <strong>Instituto Geográfico Agustín Codazzi (IGAC)</strong>—and a municipality in the Cesar department are named in his honor.
+                </li>
+              </ul>
             </div>
           </div>
-        </div>
+        </article>
       </section>
 
-      <section className={styles.section}>
-        <div className={styles.card}>
-          <h3>Documentaries, Podcasts & External Data</h3>
-          <ul className={styles.resourceList}>
-            <li className={styles.resourceItem}>
-              <span><strong>Documentary / Map Archive:</strong> [TODO: Title of resource]</span>
-              <a href="https://example.com" target="_blank" rel="noreferrer">View Resource →</a>
-            </li>
-            <li className={styles.resourceItem}>
-              <span><strong>Podcast Episode:</strong> [TODO: Title of episode]</span>
-              <a href="https://example.com" target="_blank" rel="noreferrer">Listen →</a>
-            </li>
-          </ul>
+      {expandedMap && (
+        <div
+          className={styles.lightboxBackdrop}
+          onClick={() => setExpandedMap(null)}
+        >
+          <div
+            className={styles.lightboxContent}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              className={styles.lightboxClose}
+              onClick={() => setExpandedMap(null)}
+              aria-label="Close expanded map"
+            >
+              ✕
+            </button>
+            <img
+              src={expandedMap.src}
+              alt={expandedMap.alt}
+              className={styles.lightboxImage}
+            />
+            <p className={styles.lightboxCaption}>{expandedMap.caption}</p>
+          </div>
         </div>
-      </section>
+      )}
     </div>
   );
 }
