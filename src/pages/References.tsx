@@ -32,6 +32,16 @@ export default function References() {
             <li className={styles.apaItem}>
               Skyjems. (2026). Quimbaya Goldwork - Pre-Columbian Lost-Wax Casting From The Cauca Valley. Retrieved from https://skyjems.ca/pages/encyclopedia-quimbaya-goldwork
             </li>
+            <li className={styles.apaItem}>
+              Banco de la Republica. (2026). Atlas físico y político de la república de Venezuela / dedicado por su autor, el coronel de ingenieros Agustín Codazzi al Congreso Constituyente de 1830. Retrieved from https://babel.banrepcultural.org/digital/collection/p17054coll13/id/233/.
+            </li>
+            <li className={styles.apaItem}>
+              Central Intelligence Agency. (2008). <em>Colombia: Physiographic Map</em>. Retrieved from https://www.cia.gov/resources/map/colombia/.
+            </li>
+            <li className={styles.apaItem}>
+              Spear700. (2026, December 1). <em>How Colombia's borders changed over time</em> [Video]. YouTube. http://www.youtube.com/watch?v=h3qHi8CnNUE
+            </li>
+
           </ul>
         </article>
       </section>

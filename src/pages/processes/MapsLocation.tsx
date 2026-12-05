@@ -27,10 +27,10 @@ export default function MapsLocation() {
             <div>
               <h3>Continental Location</h3>
               <p>
-                Colombia is located in the <strong>northwestern corner of South America</strong>, serving as the geographic bridge connecting South America to Central America via the Isthmus of Panama.
+                Colombia is located in the northwestern corner of South America, serving as the geographic bridge connecting South America to Central America via Panama.
               </p>
               <p>
-                It is the only South American nation with coastlines along both the <strong>Pacific Ocean</strong> to the west and the <strong>Caribbean Sea</strong> (an arm of the Atlantic Ocean) to the north. Colombia shares land borders with Panama, Venezuela, Brazil, Peru, and Ecuador.
+                It is the only South American nation with coastlines along both the Pacific Ocean to the west and the Caribbean Sea to the north. Colombia shares land borders with Panama, Venezuela, Brazil, Peru, and Ecuador.
               </p>
             </div>
           </article>
@@ -39,16 +39,11 @@ export default function MapsLocation() {
             <div>
               <h3>Latitudinal Range</h3>
               <p>
-                Colombia straddles the <strong>Equator (0°)</strong>, placing the entire country within the tropical zone. Because of this low-latitude position, Colombia experiences minimal seasonal variation in day length and temperature, with climate governed primarily by elevation rather than seasons.
+                Colombia straddles the Equator, placing the entire country within the tropical zone. Because of this low-latitude position, Colombia experiences minimal seasonal variation in day length and temperature, with climate governed primarily by elevation rather than seasons.
               </p>
               <p>
-                On the mainland, Colombia spans roughly <strong>16.7° of latitude</strong>—from <strong>12°27′ N</strong> at Punta Gallinas on the Guajira Peninsula (the northernmost point of mainland South America) down to <strong>4°13′ S</strong> along the Amazon River near Leticia (extending beyond 13°N when including the San Andrés y Providencia archipelago).
+                The mainland of Colombia spans roughly <strong>16.7° of latitude</strong>—from <strong>12°27′ N</strong> at Punta Gallinas on the Guajira Peninsula (the northernmost point of mainland South America) down to <strong>4°13′ S</strong> along the Amazon River near Leticia.
               </p>
-            </div>
-
-            <div className={styles.metaPillRow}>
-              <span className={styles.metaPill}>🧭 North: 12°27′ N (Punta Gallinas)</span>
-              <span className={styles.metaPill}>🧭 South: 4°13′ S (Leticia)</span>
             </div>
           </article>
         </div>
@@ -66,7 +61,7 @@ export default function MapsLocation() {
                   src: 'colombia_physio-2008.jpg',
                   alt: 'Physiographic and political map of Colombia (2008)',
                   caption:
-                    'Physiographic Map of Colombia (CIA, 2008): Drawn on a Transverse Mercator projection (central meridian 71°W), highlighting the three Andean cordilleras, major river systems, latitudinal gridlines (12°N to 4°S), and Caribbean/Pacific island territories.',
+                    'Physiographic Map of Colombia (CIA, 2008): Drawn on a Transverse Mercator projection (central meridian 71°W), includes Caribbean/Pacific island territories.'
                 })
               }
             >
@@ -89,9 +84,9 @@ export default function MapsLocation() {
               onClick={() =>
                 setExpandedMap({
                   src: 'lagrancolombia_map.jpg',
-                  alt: '19th-century historical map of Gran Colombia (1821–1823)',
+                  alt: '19th-century historical map of Gran Colombia (1840)',
                   caption:
-                    'Historical Map of the Republic of Colombia / Gran Colombia (1821–1823): Depicts the three founding departments—Cundinamarca (modern Colombia and Panama), Venezuela, and Ecuador—following the Wars of Independence.',
+                    'Historical Map of the Republic of Colombia / Gran Colombia (made in 1840 by Agustín Codazzi): Depicts the three founding departments—Cundinamarca (modern Colombia and Panama), Venezuela, and Ecuador.'
                 })
               }
             >
@@ -103,62 +98,78 @@ export default function MapsLocation() {
               <span className={styles.mapExpandBadge}>Click to Expand</span>
             </button>
             <figcaption className={styles.figcaption}>
-              <strong>Figure 2 — Historical Map of Gran Colombia (1821–1823):</strong> Illustrates the early post-independence union composed of the departments of Cundinamarca, Venezuela, and Ecuador.
+              <strong>Figure 2 — Historical Map of Gran Colombia:</strong> Illustrates the early post-independence union composed of the departments of Cundinamarca, Venezuela, and Ecuador.
             </figcaption>
           </figure>
         </div>
       </section>
 
+            {/* Question 3: Time Periods & Territorial History */}
       <section className={styles.section}>
         <h2 className={styles.sectionTitle}>Historical Existence & Territorial Evolution</h2>
         <article className={styles.card}>
-          <div>
-            <h3>When Has Colombia Existed?</h3>
-            <p>
-              Following nearly three centuries of Spanish colonial rule as part of the Viceroyalty of New Granada, Colombia declared independence on <strong>July 20, 1810</strong> and secured definitive independence in <strong>1819</strong>. Since independence, the nation has existed under five successive constitutional eras:
-            </p>
+          <div className={styles.timelineVideoSplit}>
+            <div>
+              <h3>When Has Colombia Existed?</h3>
+              <p>
+                Following nearly three centuries of Spanish colonial rule as part of the Viceroyalty of New Granada, Colombia declared independence on <strong>July 20, 1810</strong> and secured definitive independence in <strong>1819</strong>. Since independence, the nation has existed under five constitutional eras:
+              </p>
 
-            <ul className={styles.timelineList}>
-              <li className={styles.timelineItem}>
-                <div className={styles.timelineEra}>
-                  <span className={styles.timelineTitle}>Gran Colombia (First Republic of Colombia)</span>
-                  <span className={styles.timelineYears}>1819 – 1831</span>
-                </div>
-                <p className={styles.timelineDesc}>
-                  A large federal republic envisioned by Simón Bolívar that united present-day Colombia, Venezuela, Ecuador, and Panama before dissolving into separate nations.
-                </p>
-              </li>
+              <ul className={styles.timelineList}>
+                <li className={styles.timelineItem}>
+                  <div className={styles.timelineEra}>
+                    <span className={styles.timelineTitle}>Gran Colombia (First Republic of Colombia)</span>
+                    <span className={styles.timelineYears}>1819 – 1831</span>
+                  </div>
+                  <p className={styles.timelineDesc}>
+                    A large federal republic envisioned by Simón Bolívar that united present-day Colombia, Venezuela, Ecuador, and Panama before dissolving into separate nations.
+                  </p>
+                </li>
 
-              <li className={styles.timelineItem}>
-                <div className={styles.timelineEra}>
-                  <span className={styles.timelineTitle}>Republic of New Granada</span>
-                  <span className={styles.timelineYears}>1831 – 1858</span>
-                </div>
-                <p className={styles.timelineDesc}>
-                  Established after the secession of Venezuela and Ecuador, covering modern Colombia and Panama.
-                </p>
-              </li>
+                <li className={styles.timelineItem}>
+                  <div className={styles.timelineEra}>
+                    <span className={styles.timelineTitle}>Republic of New Granada</span>
+                    <span className={styles.timelineYears}>1831 – 1858</span>
+                  </div>
+                  <p className={styles.timelineDesc}>
+                    Established after the secession of Venezuela and Ecuador, covering modern Colombia and Panama.
+                  </p>
+                </li>
 
-              <li className={styles.timelineItem}>
-                <div className={styles.timelineEra}>
-                  <span className={styles.timelineTitle}>Granadine Confederation & United States of Colombia</span>
-                  <span className={styles.timelineYears}>1858 – 1886</span>
-                </div>
-                <p className={styles.timelineDesc}>
-                  Two federalist periods granting broad autonomy to sovereign regional states across the Andes and coasts.
-                </p>
-              </li>
+                <li className={styles.timelineItem}>
+                  <div className={styles.timelineEra}>
+                    <span className={styles.timelineTitle}>Granadine Confederation/United States of Colombia</span>
+                    <span className={styles.timelineYears}>1858 – 1886</span>
+                  </div>
+                  <p className={styles.timelineDesc}>
+                    Two federalist periods granting broad autonomy to sovereign regional states across the Andes and coasts.
+                  </p>
+                </li>
 
-              <li className={styles.timelineItem}>
-                <div className={styles.timelineEra}>
-                  <span className={styles.timelineTitle}>Republic of Colombia (Modern Era)</span>
-                  <span className={styles.timelineYears}>1886 – Present</span>
-                </div>
-                <p className={styles.timelineDesc}>
-                  Created as a centralized unitary republic under the Constitution of 1886 (with Panama separating in 1903, and modern constitutional reforms adopted in 1991).
-                </p>
-              </li>
-            </ul>
+                <li className={styles.timelineItem}>
+                  <div className={styles.timelineEra}>
+                    <span className={styles.timelineTitle}>Republic of Colombia (Modern Era)</span>
+                    <span className={styles.timelineYears}>1886 – Present</span>
+                  </div>
+                  <p className={styles.timelineDesc}>
+                    Created as a centralized unitary republic under the Constitution of 1886 (with Panama separating in 1903, and modern constitutional reforms adopted in 1991).
+                  </p>
+                </li>
+              </ul>
+            </div>
+
+            <figure className={styles.shortCard}>
+              <div className={styles.shortWrapper}>
+                <iframe
+                  src="https://www.youtube.com/embed/h3qHi8CnNUE?autoplay=1&mute=1&loop=1&playlist=h3qHi8CnNUE&controls=0&playsinline=1&rel=0"
+                  title="How Colombia's borders changed over time"
+                  allow="autoplay; encrypted-media"
+                />
+              </div>
+              <figcaption className={styles.shortCaption}>
+                <strong>Territorial Changes (1783–Today):</strong> Contraction from ~3.04M km² under New Granada to 1,141,748 km² today. Video by Spear700.
+              </figcaption>
+            </figure>
           </div>
         </article>
       </section>
