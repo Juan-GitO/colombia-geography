@@ -1112,3 +1112,224 @@
     margin: 0 auto;
   }
 }
+
+/* Three-Column Grid for the Three Andean Cordilleras */
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .grid3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cordilleraTag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #003893;
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.65rem;
+}
+
+/* Styled Data Table for Volcanoes & Earthquakes */
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  margin-top: 1rem;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  text-align: left;
+}
+
+.dataTable th {
+  background-color: #111927;
+  color: #fcd116;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 1rem;
+}
+
+.dataTable td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  vertical-align: top;
+}
+
+.dataTable tr:last-child td {
+  border-bottom: none;
+}
+
+.dataTable tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+.dataTable td strong {
+  color: var(--text-primary);
+}
+
+/* Photo Background Hero Header for Inner Pages */
+.imageHeroHeader {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  min-height: 290px;
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 2.5rem;
+  background-size: cover;
+  background-position: center 35%;
+  box-shadow: var(--shadow-md);
+  border-bottom: 4px solid #fcd116;
+}
+
+.imageHeroOverlay {
+  width: 100%;
+  padding: 4.5rem 2.25rem 2rem;
+  background: linear-gradient(
+    to top,
+    rgba(11, 17, 28, 0.92) 0%,
+    rgba(11, 17, 28, 0.58) 55%,
+    rgba(11, 17, 28, 0.15) 100%
+  );
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.imageHeroTitle {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.85rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.15;
+  margin-bottom: 0.45rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+.imageHeroSubtitle {
+  font-size: 1.02rem;
+  color: #e2e8f0;
+  max-width: 640px;
+  margin: 0;
+}
+
+.heroPhotoTag {
+  background-color: rgba(17, 25, 39, 0.82);
+  backdrop-filter: blur(4px);
+  color: #f8fafc;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(252, 209, 22, 0.45);
+  white-space: nowrap;
+}
+
+/* Compact Scannable Lists & 3-Column Cordillera Grid */
+.compactList {
+  margin-top: 0.5rem;
+  padding-left: 1.15rem;
+  color: var(--text-secondary);
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.compactList li strong {
+  color: var(--text-primary);
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 860px) {
+  .grid3 {
+    grid-template-columns: 1fr;
+  }
+
+  .imageHeroOverlay {
+    padding: 3.5rem 1.5rem 1.5rem;
+  }
+}
+
+.cordilleraTag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #003893;
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.55rem;
+}
+
+/* Compact Volcano Table */
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  margin-top: 0.85rem;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.dataTable th {
+  background-color: #111927;
+  color: #fcd116;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 0.95rem;
+}
+
+.dataTable td {
+  padding: 0.75rem 0.95rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.dataTable tr:last-child td {
+  border-bottom: none;
+}
+
+.dataTable tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+.dataTable td strong {
+  color: var(--text-primary);
+}

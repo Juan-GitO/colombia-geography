@@ -41,7 +41,21 @@ export default function References() {
             <li className={styles.apaItem}>
               Spear700. (2026, December 1). <em>How Colombia's borders changed over time</em> [Video]. YouTube. http://www.youtube.com/watch?v=h3qHi8CnNUE
             </li>
-
+            <li className={styles.apaItem}>
+              earthquakeradar.io. (2026). <em>Colombia's Earthquake History: The Andes Threat</em>. Retrieved from https://earthquakeradar.io/blog/colombia-earthquake-history-andes-threat.html.
+            </li>
+            <li className={styles.apaItem}>
+              ProQuest. (2026). Colombia: Economy. CultureGrams Online Edition. Retrieved from http://online.culturegrams.com/world/world_country_sections.php?cid=35&cn=Colombia&sname=Economy&snid=19.
+            </li>
+            <li className={styles.apaItem}>
+              Center For Strategic & International Studies. (2026). <em>A Closer Look at Colombia's Illegal, Artisanal, and Small-Scale Mining</em>. Retrieved from https://www.csis.org/analysis/closer-look-colombias-illegal-artisanal-and-small-scale-mining.
+            </li>
+            <li className={styles.apaItem}>
+              USGS. (2026). <em>National Minerals & Information Center - Colombia</em>. Retrieved from https://www.usgs.gov/centers/national-minerals-information-center/colombia.
+            </li>
+            <li className={styles.apaItem}>
+              Latin America & Carribean Geographic. (2026). <em>Colombia's Majestic Mountain Ranges: Guardians of Biodiversity and Culture</em>. Retrieved from https://lacgeo.com/mountain-ranges-colombia.
+            </li>
           </ul>
         </article>
       </section>
