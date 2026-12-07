@@ -90,7 +90,7 @@ export default function PlateTectonics() {
               <h3>Notable Historical Earthquakes</h3>
               <ul className={styles.compactList}>
                 <li>
-                  <strong>1906 Colombia–Ecuador (M8.8):</strong> One of the strongest recorded quakes; triggered a Pacific tsunami that killed 500–1,500 coastal residents.
+                  <strong>1906 Colombia–Ecuador (M8.8):</strong> One of the strongest recorded quakes, triggered a Pacific tsunami that killed 500–1,500 coastal residents.
                 </li>
                 <li>
                   <strong>1875 Cúcuta (M7.5):</strong> Destructive strike-slip rupture that leveled Cúcuta near the Venezuelan border.
